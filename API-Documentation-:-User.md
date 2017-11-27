@@ -165,7 +165,7 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
    Code: ERROR
 
-   Content: `{name:"ERROR"}`
+   Content: `{"ERROR"}`
 
 * **Sample Call**
 
@@ -223,7 +223,7 @@ Used for getting the top 10 recommended movies for a particular user. This API i
 
    Code: ERROR
 
-   Content: `{name:"ERROR"}`
+   Content: `{"ERROR"}`
 
 * **Sample Call**
 
