@@ -181,3 +181,63 @@ Used for getting the top 3 recommended movies for a particular user. This API is
                 console.log("ERROR");
            }
        );
+
+
+# **Top 10 Recommended Movies**
+
+Used for getting the top 10 recommended movies for a particular user. This API is called from the Recommended page.
+
+* **URL**
+
+   /recommended
+
+* **Method**
+
+   `POST`
+
+* **URL Params**
+
+   None
+
+* **Data Params**
+
+       {
+
+       username: "abc"
+
+       }
+
+* **Success Response**
+
+   Code: 200 
+
+   Content:
+          
+         {
+          
+          movies: ["Godfather I", "Godfather II", "Godfather III", "Harry Potter I", "Harry Potter II", "Harry Potter III", "Harry Potter IV", "Saw I", "Saw II", "Saw III"]
+          
+         }
+
+* **Error Response**
+
+   Code: ERROR
+
+   Content: `{name:"ERROR"}`
+
+* **Sample Call**
+
+       const req = this.http.post('/recommended', {username:this.name});
+       req.subscribe(
+           res => {
+               var response = res["_body"];
+	       this.movies = JSON.parse(response)['movies'];
+	       if(this.movies.length == 0)
+  	       {
+  	           this.movies = ['No results!'];
+  	       }
+  	    },
+	    err => {
+	        console.log("ERROR");
+	    }
+       );
