@@ -1,6 +1,6 @@
 # **Sign Up User**
 
-Used for signing up new users. This API is called from the Sign up page. It is used to modify the database to add the new user.
+Used for signing up new users. This API is called from the Sign up page on clicking the sign up button. It is used to modify the database to add the new user.
 
 * **URL**
 
@@ -61,7 +61,7 @@ Used for signing up new users. This API is called from the Sign up page. It is u
 
 # **Login User**
 
-Used for logging in existing users to get their information. This API is called from the Login page.
+Used for logging in existing users to get their information. This API is called from the Login page on clicking the login button.
 
 * **URL**
 
@@ -123,7 +123,7 @@ Used for logging in existing users to get their information. This API is called 
 
 # **Top 3 Recommended Movies**
 
-Used for getting the top 3 recommended movies for a particular user. This API is called from the Profile page.
+Used for getting the top 3 recommended movies for a particular user. This API is called from the Profile page on page initialization.
 
 * **URL**
 
@@ -185,7 +185,7 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
 # **Top 10 Recommended Movies**
 
-Used for getting the top 10 recommended movies for a particular user. This API is called from the Recommended page.
+Used for getting the top 10 recommended movies for a particular user. This API is called from the Recommended page on page initialization.
 
 * **URL**
 
