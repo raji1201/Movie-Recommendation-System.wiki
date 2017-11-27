@@ -308,7 +308,7 @@ Used for updating the move rating in the database using the rating given by the 
        );
 
 
-# **Top 10 Rated Movies**
+# **Watched Movies**
 
 Used for getting the movies watched by the currently logged in user. This API is called from the Movieswatched page on page initialization.
 
@@ -364,19 +364,55 @@ Used for getting the movies watched by the currently logged in user. This API is
            }
        );
 
-const req = this.http.post('/watchedmovies', {username:this.name});
-		
-    /** Gets the http response with the movie list as an array. */
-    req.subscribe(
-    	res => {
-				var response = res["_body"];
-        console.log(response);
-		    /** Bind the movie details from the http response to local variables. */
-        this.movies = JSON.parse(response)['movies'];
-          
-        if(this.movies.length == 0)
-  			{
-  			  this.movies = ['No results!'];
-  			}
-      }
-    );
+
+
+# **Top 10 Movies**
+
+Used for getting the top 10 rated movies. This API is called from the Trm (Top Rated Movies) page on page initialization.
+
+* **URL**
+
+   /seemore
+
+* **Method**
+
+   `GET`
+
+* **URL Params**
+
+   None
+
+* **Data Params**
+
+    None
+
+* **Success Response**
+
+   Code: 200 
+
+   Content:
+ 
+       {
+
+       movie:["The Shawshank Redemption","The Godfather","Fight Club","Pulp Fiction","Schindler's List","Whiplash","Spirited Away","The Godfather: Part II","The Dark Knight","Forrest Gump"]
+
+       }
+
+* **Error Response**
+
+   Code: ERROR
+
+   Content: {"ERROR"}
+
+* **Sample Call**
+
+       const req = this.http.get('/seemore');
+       req.subscribe(
+           res => {
+               var response = res["_body"];
+               this.movies = JSON.parse(response)['movie'];
+           },
+           err => {
+               console.log("ERROR");
+           }
+       );
