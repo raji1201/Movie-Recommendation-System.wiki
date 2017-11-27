@@ -26,9 +26,9 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
  
        {
 
-       m1:"Saw 1"
+       m1:"Saw 1",
 
-       m2:"Saw 2"
+       m2:"Saw 2",
 
        m3:"Saw 3"
 
@@ -54,3 +54,85 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
                console.log("ERROR");
            }
        );
+
+
+# **Movie Review**
+
+Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page.
+
+* **URL**
+
+   /moviereview
+
+* **Method**
+
+   `POST`
+
+* **URL Params**
+
+   None
+
+* **Data Params**
+
+       {
+
+       movie : "The Godfather"
+   
+       }
+
+* **Success Response**
+
+   Code: 200 
+
+   Content:
+ 
+       {
+
+       budget:6000000,
+
+       site:"http://www.thegodfather.com/",
+
+       genres:["Drama","Crime"],
+
+       des:"Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+
+       rel:"3/14/1972",
+
+       run:175,
+
+       tag:"An offer you can't refuse.",
+
+       production:["Paramount Pictures","Alfran Productions"],
+
+       title:"The Godfather",
+
+       rating:8.4,
+
+       user:5897
+
+       }
+
+* **Error Response**
+
+   None
+
+* **Sample Call**
+
+       const req = this.http.post('/moviereview', {movie:this.name});
+       req.subscribe(
+           res => {
+               var response = res["_body"];
+               this.name = JSON.parse(response)['title'];
+               this.genres = JSON.parse(response)['genres'];
+               this.budget = JSON.parse(response)['budget'];
+               this.website = JSON.parse(response)['site'];
+               this.run = JSON.parse(response)['run'];
+               this.rel = JSON.parse(response)['rel'];
+               this.des = JSON.parse(response)['des'];
+               this.tag = JSON.parse(response)['tag'];
+               this.production = JSON.parse(response)['production'];
+               this.rating = JSON.parse(response)['rating'];
+               this.users = JSON.parse(response)['user'];    
+      	   }
+       );
+    });
