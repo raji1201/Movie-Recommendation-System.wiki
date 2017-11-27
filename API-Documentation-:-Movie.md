@@ -132,6 +132,6 @@ Used for getting the review and other related information for a particular movie
                this.tag = JSON.parse(response)['tag'];
                this.production = JSON.parse(response)['production'];
                this.rating = JSON.parse(response)['rating'];
-               this.users = JSON.parse(response)['user'];    
-      	   }
+               this.users = JSON.parse(response)['user'];
+           }
        );
