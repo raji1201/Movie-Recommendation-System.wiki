@@ -18,11 +18,11 @@ Used for signing up new users. This API is called from the Sign up page. It is u
 
        {
 
-       email : "abc@gmail.com"
+       email : "abc@gmail.com",
 
-       name : "ABC"
+       name : "ABC",
 
-       password : "abc"
+       password : "abc",
 
        verifyPassword : "abc"
 
@@ -79,7 +79,7 @@ Used for logging in existing users to get their information. This API is called 
 
        {
 
-       email : "abc@gmail.com"
+       email : "abc@gmail.com",
 
        password : "abc"
 
@@ -153,9 +153,9 @@ Used for getting the top 3 recommended movies for a particular user. This API is
           
          {
           
-          r1:"Godfather I"
+          r1:"Godfather I",
           
-          r2:"Godfather II"
+          r2:"Godfather II",
           
           r3:"Godfather III"
 
