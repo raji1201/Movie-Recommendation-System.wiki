@@ -246,3 +246,63 @@ Used for updating the database that the currently logged in user has watched a p
                this.watchStatus = 'Watched';
            }
        );
+
+
+# **Update Movie Rating**
+
+Used for updating the move rating in the database using the rating given by the currently logged in user for a particular movie. This API is called from the Movie-Review page when the rating is clicked.
+
+* **URL**
+
+   /updateRating
+
+* **Method**
+
+   `POST`
+
+* **URL Params**
+
+   None
+
+* **Data Params**
+
+       {
+
+       movie:"Whiplash",
+
+       username:"ABC",
+
+       rating: 10
+   
+       }
+
+* **Success Response**
+
+   Code: 200 
+
+   Content: 
+
+       {
+
+       rating:8.3,
+
+       users:4256
+
+       }
+ 
+* **Error Response**
+
+   Code: ERROR
+
+   Content: {"ERROR"}
+
+* **Sample Call**
+
+       const req = this.http.post('/updateRating', {movie:this.name, username:this.userService.getCurrUser(), rating:n});
+       req.subscribe(
+           res => {
+               var response = res["_body"];
+               this.rating = JSON.parse(response)['rating'];
+               this.users = JSON.parse(response)['users'];
+           }
+       );
