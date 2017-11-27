@@ -135,4 +135,3 @@ Used for getting the review and other related information for a particular movie
                this.users = JSON.parse(response)['user'];    
       	   }
        );
-    });
