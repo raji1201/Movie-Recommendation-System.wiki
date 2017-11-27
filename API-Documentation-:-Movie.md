@@ -25,9 +25,13 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
    Content:
  
        {
+
        m1:"Saw 1"
+
        m2:"Saw 2"
+
        m3:"Saw 3"
+
        }
 
 * **Error Response**
