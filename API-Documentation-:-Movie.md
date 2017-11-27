@@ -1,6 +1,6 @@
 # **Top 3 Movies**
 
-Used for getting the 3 top rated movies. This API is called from the Home page and the Profile page. It is used to get the 3 top rated movies from the database.
+Used for getting the 3 top rated movies. This API is called from the Home page and the Profile page on page initialization. It is used to get the 3 top rated movies from the database.
 
 * **URL**
 
@@ -58,7 +58,7 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
 # **Movie Review**
 
-Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page.
+Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization.
 
 * **URL**
 
@@ -133,5 +133,116 @@ Used for getting the review and other related information for a particular movie
                this.production = JSON.parse(response)['production'];
                this.rating = JSON.parse(response)['rating'];
                this.users = JSON.parse(response)['user'];
+           }
+       );
+
+
+# **Check Movie Watched**
+
+Used for checking if the currently logged in user has watched a particular movie. This API is called from the Movie-Review page on page initialization.
+
+* **URL**
+
+   /checkWatched
+
+* **Method**
+
+   `POST`
+
+* **URL Params**
+
+   None
+
+* **Data Params**
+
+       {
+
+       movie:"The Godfather",
+
+       username:"ABC"
+   
+       }
+
+* **Success Response**
+
+   Code: 200 
+
+   Content:
+ 
+       {
+
+       watch:true
+
+       }
+
+   OR
+
+       {
+
+       watch:false
+
+       }
+
+* **Error Response**
+
+   None
+
+* **Sample Call**
+
+       const req = this.http.post('/checkWatched', {movie:this.name, username:this.userService.getCurrUser()});
+       req.subscribe(
+           res => {
+               var response = res["_body"];
+               if(JSON.parse(response)['watch'])
+                   this.watchStatus = 'Watched';
+               else
+                   this.watchStatus = 'Add to watched list'
+           }
+       );
+
+
+
+# **Movie Watched**
+
+Used for updating the database that the currently logged in user has watched a particular movie. This API is called from the Movie-Review page when the watched button is clicked.
+
+* **URL**
+
+   /watched
+
+* **Method**
+
+   `POST`
+
+* **URL Params**
+
+   None
+
+* **Data Params**
+
+       {
+
+       movie:"Whiplash",
+
+       username:"ABC"
+   
+       }
+
+* **Success Response**
+
+   Code: 200 
+
+   Content: None
+ 
+* **Error Response**
+
+   None
+
+* **Sample Call**
+
+       const req = this.http.post('/watched', {movie:this.name, username:this.userService.getCurrUser()});
+       req.subscribe(
+           res => {
+               this.watchStatus = 'Watched';
            }
        );
