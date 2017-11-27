@@ -1,4 +1,4 @@
-# **Sign up User**
+# **Sign Up User**
 
 Used for signing up new users. This API is called from the Sign up page. It is used to modify the database to add the new user.
 
@@ -12,16 +12,7 @@ Used for signing up new users. This API is called from the Sign up page. It is u
 
 * **URL Params**
 
-   **Required:**
-
-   `name=[string]`
-
-   `email=[string]`
-
-   `password=[string]`
-
-   `verifyPassword=[string]`
-
+   None
 
 * **Data Params**
 
@@ -52,33 +43,19 @@ Used for signing up new users. This API is called from the Sign up page. It is u
 * **Sample Call**
 
        const req = this.http.post('/signupuser', formData);
-
        req.subscribe(
-
            res => {
-
                var response = res["_body"];
-
                var name = JSON.parse(response)['name'];
-
                if(name == "DUPLICATE")
-
                    this.router.navigate(['/']);
-
                else
-
                    this.router.navigate(['/profile', name]);
-
                this.userService.setUserLoggedIn(name);
-
            },
-
            err => {
-
                console.log("ERROR");
-
            }
-
        );
 
 
@@ -96,12 +73,7 @@ Used for logging in existing users to get their information. This API is called 
 
 * **URL Params**
 
-   **Required:**
-
-   `email=[string]`
-
-   `password=[string]`
-
+    None
 
 * **Data Params**
 
@@ -128,17 +100,11 @@ Used for logging in existing users to get their information. This API is called 
 * **Sample Call**
 
        const req = this.http.post('/loginuser', formData);
-
        req.subscribe(
-
            res => {
-
                var response = res["_body"];
-
                var name = JSON.parse(response)['name'];
-
                if(name == "ERROR")
-          
                {
                    alert('Login unsuccessful');
                    this.router.navigate(['/']);
@@ -151,5 +117,67 @@ Used for logging in existing users to get their information. This API is called 
             },
             err => {
                    console.log("ERROR");
+           }
+       );
+
+
+# **Top 3 Recommended Movies**
+
+Used for getting the top 3 recommended movies for a particular user. This API is called from the Profile page.
+
+* **URL**
+
+   /reco
+
+* **Method**
+
+   `POST`
+
+* **URL Params**
+
+   None
+
+* **Data Params**
+
+       {
+
+       username: "abc"
+
+       }
+
+* **Success Response**
+
+   Code: 200 
+
+   Content:
+          
+         {
+          
+          r1:"Godfather I"
+          
+          r2:"Godfather II"
+          
+          r3:"Godfather III"
+
+          }
+
+* **Error Response**
+
+   Code: ERROR
+
+   Content: `{name:"ERROR"}`
+
+* **Sample Call**
+
+       const req1 = this.http.post('/reco', {username:this.name});
+       req1.subscribe(
+           res => {
+                var response = res["_body"];
+                this.r1 = JSON.parse(response)['r1'];
+                this.r2 = JSON.parse(response)['r2'];
+                this.r3 = JSON.parse(response)['r3'];
+           },
+           err => {
+                console.log("ERROR");
            }
        );
