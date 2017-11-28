@@ -1,1 +1,1 @@
-[[https://github.com/raji1201/Movie-Recommendation-System/raw/master/gifs/g2.gif|alt=GIF]]
+[[https://github.com/raji1201/Movie-Recommendation-System/raw/master/gifs/g1.gif|alt=GIF]]
