@@ -34,11 +34,11 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
        }
 
-{String} m1: Top rated movie 1 
+   {String} m1: Top rated movie 1 
 
-{String} m2: Top rated movie 2
+   {String} m2: Top rated movie 2
 
-{String} m3: Top rated movie 3
+   {String} m3: Top rated movie 3
 
 * **Error Response**
 
@@ -46,7 +46,7 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
    Content: `{"ERROR"}`
 
-{String} ERROR
+   {String} ERROR
 
 * **Sample Call**
 
@@ -88,7 +88,7 @@ Used for getting the review and other related information for a particular movie
    
        }
 
-{String} movie: Movie name for which review is needed.
+   {String} movie: Movie name for which review is needed.
 
 * **Success Response**
 
@@ -122,27 +122,27 @@ Used for getting the review and other related information for a particular movie
 
        }
 
-{Integer} budget: budget of movie.
+   {Integer} budget: budget of movie.
 
-{String} site: movie website
+   {String} site: movie website
 
-{String[]} genres: genres the move is tagged for.
+   {String[]} genres: genres the move is tagged for.
 
-{String} des: Description of movie.
+   {String} des: Description of movie.
 
-{String} rel: Release date of the movie
+   {String} rel: Release date of the movie
 
-{Integer} run: Number of days the movie ran.
+   {Integer} run: Number of days the movie ran.
 
-{String} tag: The tag of the movie
+   {String} tag: The tag of the movie
 
-{String[]} production: List of production companies which produced the movie.
+   {String[]} production: List of production companies which produced the movie.
 
-{String} title: Title of the  movie
+   {String} title: Title of the  movie
 
-{Integer} rating: Rating of movie on a scale of 10.
+   {Integer} rating: Rating of movie on a scale of 10.
 
-{Integer} user: Number of users who rated the movie
+   {Integer} user: Number of users who rated the movie
 
 * **Error Response**
 
@@ -195,9 +195,9 @@ Used for checking if the currently logged in user has watched a particular movie
    
        }
 
-{String} movie: Movie name for which watch status is needed.
+   {String} movie: Movie name for which watch status is needed.
 
-{String} username: Username of user.
+   {String} username: Username of user.
 
 
 * **Success Response**
@@ -220,7 +220,7 @@ Used for checking if the currently logged in user has watched a particular movie
 
        }
 
-{Boolean} watch: Indicates whether a user has watched the movie or not.
+   {Boolean} watch: Indicates whether a user has watched the movie or not.
 
 * **Error Response**
 
@@ -267,9 +267,9 @@ Used for updating the database that the currently logged in user has watched a p
    
        }
 
-{String} movie: Movie name for which watch status needs to be updated..
+   {String} movie: Movie name for which watch status needs to be updated.
 
-{String} username: Username of user.
+   {String} username: Username of user.
 
 * **Success Response**
 
@@ -318,11 +318,11 @@ Used for updating the movie rating in the database using the rating given by the
    
        }
 
-{String} movie: Movie name for which watch status needs to be updated.
+   {String} movie: Movie name for which watch status needs to be updated.
 
-{String} username: Username of user.
+   {String} username: Username of user.
 
-{Integer} rating: rating the user gives to the movie
+   {Integer} rating: rating the user gives to the movie.
 
 * **Success Response**
 
@@ -338,9 +338,9 @@ Used for updating the movie rating in the database using the rating given by the
 
        }
 
-{Integer} rating: rating of the movie after user rates it.
+   {Integer} rating: rating of the movie after user rates it.
 
-{Integer} users: Total ratings the movie has received.
+   {Integer} users: Total ratings the movie has received.
 
 * **Error Response**
 
@@ -348,7 +348,7 @@ Used for updating the movie rating in the database using the rating given by the
 
    Content: {"ERROR"}
 
-{String} ERROR: Response when an error is encountered.
+   {String} ERROR: Response when an error is encountered.
 
 
 * **Sample Call**
@@ -387,7 +387,7 @@ Used for getting the movies watched by the currently logged in user. This API is
    
        }
 
-{String} username: Username of user.
+   {String} username: Username of user.
 
 
 * **Success Response**
@@ -402,7 +402,7 @@ Used for getting the movies watched by the currently logged in user. This API is
 
        }
 
-{String[]} movies: Movies watched by the user.
+   {String[]} movies: Movies watched by the user.
 
 * **Error Response**
 
@@ -410,7 +410,7 @@ Used for getting the movies watched by the currently logged in user. This API is
 
    Content: {"ERROR"}
 
-{String} ERROR: Response when an error is encountered.
+   {String} ERROR: Response when an error is encountered.
 
 * **Sample Call**
 
@@ -460,7 +460,7 @@ Used for getting the top 10 rated movies. This API is called from the Trm (Top R
 
        }
 
-{String[]} movies: Top rated movies.
+   {String[]} movies: Top rated movies.
 
 * **Error Response**
 
@@ -468,7 +468,7 @@ Used for getting the top 10 rated movies. This API is called from the Trm (Top R
 
    Content: {"ERROR"}
 
-{String} ERROR: Response when an error is encountered.
+   {String} ERROR: Response when an error is encountered.
 
 * **Sample Call**
 
