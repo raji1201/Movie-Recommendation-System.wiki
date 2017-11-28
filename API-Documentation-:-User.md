@@ -28,11 +28,13 @@ Used for signing up new users. This API is called from the Sign up page on click
 
        }
 
-{String} name: Username of user
+   {String} email: Email of user
 
-{String} password: password of user
+   {String} name: Username of user
 
-{String} verifyPassword: password of user
+   {String} password: password of user
+
+   {String} verifyPassword: password of user
 
 
 
@@ -42,7 +44,7 @@ Used for signing up new users. This API is called from the Sign up page on click
 
    Content: `{name:"ABC"}`
 
-{String} username: username of user. 
+   {String} username: username of user. 
 
 * **Error Response**
 
@@ -50,7 +52,7 @@ Used for signing up new users. This API is called from the Sign up page on click
 
    Content: `{name:"DUPLICATE"}`
 
-{String} name: If the user already exists in the database, then mySQL gives an error. That error is caught and correspondingly a DUPLICATE output is sent back. If the two passwords do not match a output of NOTEQUAL is sent back to show that the passwords do not match.
+   {String} name: If the user already exists in the database, then MySQL gives an error. That error is caught and correspondingly a DUPLICATE output is sent back. If the two passwords do not match a output of NOTEQUAL is sent back to show that the passwords do not match.
 
 * **Sample Call**
 
@@ -97,9 +99,9 @@ Used for logging in existing users to get their information. This API is called 
 
        }
 
-{String} email: email of user
+   {String} email: email of user
 
-{String} password: password of user
+   {String} password: password of user
 
 
 
@@ -109,7 +111,7 @@ Used for logging in existing users to get their information. This API is called 
 
    Content: `{name:"ABC"}`
 
-{String} name: success response containing the username. 
+   {String} name: success response containing the username. 
 
 
 * **Error Response**
@@ -118,7 +120,7 @@ Used for logging in existing users to get their information. This API is called 
 
    Content: `{name:"ERROR"}`
 
-{String} name: The word ERROR is sent back signifying that there was some mistake in either email or password and should be rechecked.
+   {String} name: The word ERROR is sent back signifying that there was some mistake in either email or password and should be rechecked.
 
 * **Sample Call**
 
@@ -168,7 +170,7 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
        }
 
-{String} name: username of user
+   {String} username: username of user
 
 * **Success Response**
 
@@ -186,11 +188,11 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
           }
 
-{String} r1: Top recommended movie 1
+   {String} r1: Top recommended movie 1
 
-{String} r2: Top recommended movie 2
+   {String} r2: Top recommended movie 2
 
-{String} r3: Top recommended movie 3
+   {String} r3: Top recommended movie 3
 
 
 
@@ -200,7 +202,7 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
    Content: `{"ERROR"}`
 
-{String} name: response when an error is encountered
+   {String} name: response when an error is encountered
 
 * **Sample Call**
 
@@ -242,7 +244,7 @@ Used for getting the top 10 recommended movies for a particular user. This API i
 
        }
 
-{String} username: username of user
+   {String} username: username of user
 
 * **Success Response**
 
@@ -256,7 +258,7 @@ Used for getting the top 10 recommended movies for a particular user. This API i
           
          }
 
-{String[]}: response containing the array of recommended movies
+   {String[]}: response containing the array of recommended movies
 
 * **Error Response**
 
@@ -264,7 +266,7 @@ Used for getting the top 10 recommended movies for a particular user. This API i
 
    Content: `{"ERROR"}`
 
-{String} response containing error
+   {String} response containing error
 
 * **Sample Call**
 
