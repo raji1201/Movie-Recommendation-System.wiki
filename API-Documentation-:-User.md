@@ -1,6 +1,6 @@
 # **Sign Up User**
 
-Used for signing up new users. This API is called from the Sign up page on clicking the sign up button. It is used to modify the database to add the new user. The request has email, name, password and verifyPassword of type String. The success and error JSON response have content of String type.
+Used for signing up new users. This API is called from the Sign up page on clicking the sign up button. It is used to modify the database to add the new user.
 
 * **URL**
 
@@ -28,17 +28,29 @@ Used for signing up new users. This API is called from the Sign up page on click
 
        }
 
+{String} name: Username of user
+
+{String} password: password of user
+
+{String} verifyPassword: password of user
+
+
+
 * **Success Response**
 
    Code: 200 
 
    Content: `{name:"ABC"}`
 
+{String} username: username of user
+
 * **Error Response**
 
    Code: ER_DUP_ENTRY
 
    Content: `{name:"DUPLICATE"}`
+
+{String} name: Error response when user tries a username which is already taken
 
 * **Sample Call**
 
@@ -61,8 +73,7 @@ Used for signing up new users. This API is called from the Sign up page on click
 
 # **Login User**
 
-Used for logging in existing users to get their information. This API is called from the Login page on clicking the login button. The request has email, password of type String. The success and error JSON response have content of String type.
-
+Used for logging in existing users to get their information. This API is called from the Login page on clicking the login button. 
 
 * **URL**
 
@@ -86,17 +97,28 @@ Used for logging in existing users to get their information. This API is called 
 
        }
 
+{String} email: email of user
+
+{String} verifyPassword: password of user
+
+
+
 * **Success Response**
 
    Code: 200 
 
    Content: `{name:"ABC"}`
 
+{String} name: success response containing the username
+
+
 * **Error Response**
 
    Code: ERROR
 
    Content: `{name:"ERROR"}`
+
+{String} name: response when an error is encountered
 
 * **Sample Call**
 
@@ -124,7 +146,7 @@ Used for logging in existing users to get their information. This API is called 
 
 # **Top 3 Recommended Movies**
 
-Used for getting the top 3 recommended movies for a particular user. This API is called from the Profile page on page initialization. The request has username of type String. The success response has 3 fields of type String and error of String type.
+Used for getting the top 3 recommended movies for a particular user. This API is called from the Profile page on page initialization. 
 
 * **URL**
 
@@ -146,6 +168,8 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
        }
 
+{String} name: username of user
+
 * **Success Response**
 
    Code: 200 
@@ -162,11 +186,21 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
           }
 
+{String} r1: Top recommended movie 1
+
+{String} r2: Top recommended movie 2
+
+{String} r3: Top recommended movie 3
+
+
+
 * **Error Response**
 
    Code: ERROR
 
    Content: `{"ERROR"}`
+
+{String} name: response when an error is encountered
 
 * **Sample Call**
 
@@ -186,8 +220,7 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
 # **Top 10 Recommended Movies**
 
-Used for getting the top 10 recommended movies for a particular user. This API is called from the Recommended page on page initialization. The request has username of type String. The success response has movies as array of Strings and error of String type.
-
+Used for getting the top 10 recommended movies for a particular user. This API is called from the Recommended page on page initialization. 
 
 * **URL**
 
@@ -209,6 +242,8 @@ Used for getting the top 10 recommended movies for a particular user. This API i
 
        }
 
+{String} username: username of user
+
 * **Success Response**
 
    Code: 200 
@@ -221,11 +256,15 @@ Used for getting the top 10 recommended movies for a particular user. This API i
           
          }
 
+{String[]}: response containing the array of recommended movies
+
 * **Error Response**
 
    Code: ERROR
 
    Content: `{"ERROR"}`
+
+{String} response containing error
 
 * **Sample Call**
 
