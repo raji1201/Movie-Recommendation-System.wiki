@@ -34,6 +34,8 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
        }
 
+1
+
 * **Error Response**
 
    Code: ERROR
