@@ -1,6 +1,6 @@
 # **Sign Up User**
 
-Used for signing up new users. This API is called from the Sign up page on clicking the sign up button. It is used to modify the database to add the new user.
+Used for signing up new users. This API is called from the Sign up page on clicking the sign up button. It is used to modify the database to add the new user. The request has email, name, password and verifyPassword of type String. The success and error JSON response have content of String type.
 
 * **URL**
 
@@ -61,7 +61,8 @@ Used for signing up new users. This API is called from the Sign up page on click
 
 # **Login User**
 
-Used for logging in existing users to get their information. This API is called from the Login page on clicking the login button.
+Used for logging in existing users to get their information. This API is called from the Login page on clicking the login button. The request has email, password of type String. The success and error JSON response have content of String type.
+
 
 * **URL**
 
@@ -123,7 +124,7 @@ Used for logging in existing users to get their information. This API is called 
 
 # **Top 3 Recommended Movies**
 
-Used for getting the top 3 recommended movies for a particular user. This API is called from the Profile page on page initialization.
+Used for getting the top 3 recommended movies for a particular user. This API is called from the Profile page on page initialization. The request has username of type String. The success response has 3 fields of type String and error of String type.
 
 * **URL**
 
@@ -185,7 +186,8 @@ Used for getting the top 3 recommended movies for a particular user. This API is
 
 # **Top 10 Recommended Movies**
 
-Used for getting the top 10 recommended movies for a particular user. This API is called from the Recommended page on page initialization.
+Used for getting the top 10 recommended movies for a particular user. This API is called from the Recommended page on page initialization. The request has username of type String. The success response has movies as array of Strings and error of String type.
+
 
 * **URL**
 
