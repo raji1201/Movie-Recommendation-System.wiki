@@ -59,7 +59,8 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 # **Movie Review**
 
 Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization. Parameter 'movie' of type String is sent using the method POST and the response JSON has the following fields with their associated types
-* 'budget': number
+ 
+'budget': number
   
 
 * **URL**
