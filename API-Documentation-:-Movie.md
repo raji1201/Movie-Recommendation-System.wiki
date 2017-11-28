@@ -66,8 +66,7 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
 # **Movie Review**
 
-Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization. Parameter 'movie' of type String is sent using the method POST and the response JSON has the following fields with their associated types: budget, run, rating, user of type number, site, des, rel, tag, title of type String, genres and production are array of String. 
-  
+Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization. 
 
 * **URL**
 
@@ -172,8 +171,7 @@ Used for getting the review and other related information for a particular movie
 
 # **Check Movie Watched**
 
-Used for checking if the currently logged in user has watched a particular movie. This API is called from the Movie-Review page on page initialization. The request JSON has String parameters which are movie and username. The response JSON is of type boolean with field 'watch'.
-
+Used for checking if the currently logged in user has watched a particular movie. This API is called from the Movie-Review page on page initialization. 
 * **URL**
 
    /checkWatched
@@ -196,6 +194,11 @@ Used for checking if the currently logged in user has watched a particular movie
    
        }
 
+{String}movie: Movie name for which watch status is needed.
+
+{String}username: Username of user.
+
+
 * **Success Response**
 
    Code: 200 
@@ -215,6 +218,8 @@ Used for checking if the currently logged in user has watched a particular movie
        watch:false
 
        }
+
+{boolean} watch: Indicates whether a user has watched the movie or not.
 
 * **Error Response**
 
@@ -237,7 +242,7 @@ Used for checking if the currently logged in user has watched a particular movie
 
 # **Movie Watched**
 
-Used for updating the database that the currently logged in user has watched a particular movie. This API is called from the Movie-Review page when the watched button is clicked. The request JSON has String parameters which are movie and username. 
+Used for updating the database that the currently logged in user has watched a particular movie. This API is called from the Movie-Review page when the watched button is clicked.
 
 * **URL**
 
@@ -261,6 +266,10 @@ Used for updating the database that the currently logged in user has watched a p
    
        }
 
+{String}movie: Movie name for which watch status needs to be updated..
+
+{String}username: Username of user.
+
 * **Success Response**
 
    Code: 200 
@@ -283,7 +292,7 @@ Used for updating the database that the currently logged in user has watched a p
 
 # **Update Movie Rating**
 
-Used for updating the move rating in the database using the rating given by the currently logged in user for a particular movie. This API is called from the Movie-Review page when the rating is clicked. The request JSON has String parameters which are movie and username and rating of type number. The JSON response has rating and users of type number. 
+Used for updating the movie rating in the database using the rating given by the currently logged in user for a particular movie. This API is called from the Movie-Review page when the rating is clicked. The request JSON has String parameters which are movie and username and rating of type number. The JSON response has rating and users of type number. 
 
 * **URL**
 
@@ -309,6 +318,12 @@ Used for updating the move rating in the database using the rating given by the 
    
        }
 
+{String}movie: Movie name for which watch status needs to be updated.
+
+{String}username: Username of user.
+
+{Integer}rating: rating the user gives to the movie
+
 * **Success Response**
 
    Code: 200 
@@ -322,12 +337,19 @@ Used for updating the move rating in the database using the rating given by the 
        users:4256
 
        }
- 
+
+{Integer}rating: rating of the movie after user rates it.
+
+{Integer}users: Total ratings the movie has received.
+
 * **Error Response**
 
    Code: ERROR
 
    Content: {"ERROR"}
+
+{String} ERROR: Response when an error is encountered.
+
 
 * **Sample Call**
 
@@ -364,6 +386,9 @@ Used for getting the movies watched by the currently logged in user. This API is
        username: "ABC"
    
        }
+
+{String}username: Username of user.
+
 
 * **Success Response**
 
