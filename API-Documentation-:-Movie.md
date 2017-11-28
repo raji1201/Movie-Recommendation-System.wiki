@@ -36,9 +36,9 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
 {String} m1: Top rated movie 1 
 
-{String}m2: Top rated movie 2
+{String} m2: Top rated movie 2
 
-{String}m3: Top rated movie 3
+{String} m3: Top rated movie 3
 
 * **Error Response**
 
@@ -88,7 +88,7 @@ Used for getting the review and other related information for a particular movie
    
        }
 
-{String}movie: Movie name for which review is needed.
+{String} movie: Movie name for which review is needed.
 
 * **Success Response**
 
@@ -126,7 +126,7 @@ Used for getting the review and other related information for a particular movie
 
 {String} site: movie website
 
-{Array of String} genres: genres the move is tagged for.
+{String[]} genres: genres the move is tagged for.
 
 {String} des: Description of movie.
 
@@ -136,7 +136,7 @@ Used for getting the review and other related information for a particular movie
 
 {String} tag: The tag of the movie
 
-{Array of String} production: List of production companies which produced the movie.
+{String[]} production: List of production companies which produced the movie.
 
 {String} title: Title of the  movie
 
@@ -172,6 +172,7 @@ Used for getting the review and other related information for a particular movie
 # **Check Movie Watched**
 
 Used for checking if the currently logged in user has watched a particular movie. This API is called from the Movie-Review page on page initialization. 
+
 * **URL**
 
    /checkWatched
@@ -194,9 +195,9 @@ Used for checking if the currently logged in user has watched a particular movie
    
        }
 
-{String}movie: Movie name for which watch status is needed.
+{String} movie: Movie name for which watch status is needed.
 
-{String}username: Username of user.
+{String} username: Username of user.
 
 
 * **Success Response**
@@ -219,7 +220,7 @@ Used for checking if the currently logged in user has watched a particular movie
 
        }
 
-{boolean} watch: Indicates whether a user has watched the movie or not.
+{Boolean} watch: Indicates whether a user has watched the movie or not.
 
 * **Error Response**
 
@@ -266,9 +267,9 @@ Used for updating the database that the currently logged in user has watched a p
    
        }
 
-{String}movie: Movie name for which watch status needs to be updated..
+{String} movie: Movie name for which watch status needs to be updated..
 
-{String}username: Username of user.
+{String} username: Username of user.
 
 * **Success Response**
 
@@ -317,11 +318,11 @@ Used for updating the movie rating in the database using the rating given by the
    
        }
 
-{String}movie: Movie name for which watch status needs to be updated.
+{String} movie: Movie name for which watch status needs to be updated.
 
-{String}username: Username of user.
+{String} username: Username of user.
 
-{Integer}rating: rating the user gives to the movie
+{Integer} rating: rating the user gives to the movie
 
 * **Success Response**
 
@@ -337,9 +338,9 @@ Used for updating the movie rating in the database using the rating given by the
 
        }
 
-{Integer}rating: rating of the movie after user rates it.
+{Integer} rating: rating of the movie after user rates it.
 
-{Integer}users: Total ratings the movie has received.
+{Integer} users: Total ratings the movie has received.
 
 * **Error Response**
 
@@ -386,7 +387,7 @@ Used for getting the movies watched by the currently logged in user. This API is
    
        }
 
-{String}username: Username of user.
+{String} username: Username of user.
 
 
 * **Success Response**
@@ -401,7 +402,7 @@ Used for getting the movies watched by the currently logged in user. This API is
 
        }
 
-{Array of String}movies: Movies watched by the user.
+{String[]} movies: Movies watched by the user.
 
 * **Error Response**
 
@@ -459,7 +460,7 @@ Used for getting the top 10 rated movies. This API is called from the Trm (Top R
 
        }
 
-{Array of String}movies: Top rated movies.
+{String[]} movies: Top rated movies.
 
 * **Error Response**
 
