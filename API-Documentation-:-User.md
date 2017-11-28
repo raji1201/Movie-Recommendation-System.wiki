@@ -42,7 +42,7 @@ Used for signing up new users. This API is called from the Sign up page on click
 
    Content: `{name:"ABC"}`
 
-{String} username: username of user
+{String} username: username of user. 
 
 * **Error Response**
 
@@ -50,7 +50,7 @@ Used for signing up new users. This API is called from the Sign up page on click
 
    Content: `{name:"DUPLICATE"}`
 
-{String} name: Error response when user tries a username which is already taken
+{String} name: If the user already exists in the database, then mySQL gives an error. That error is caught and correspondingly a DUPLICATE output is sent back. If the two passwords do not match a output of NOTEQUAL is sent back to show that the passwords do not match.
 
 * **Sample Call**
 
@@ -99,7 +99,7 @@ Used for logging in existing users to get their information. This API is called 
 
 {String} email: email of user
 
-{String} verifyPassword: password of user
+{String} password: password of user
 
 
 
@@ -109,7 +109,7 @@ Used for logging in existing users to get their information. This API is called 
 
    Content: `{name:"ABC"}`
 
-{String} name: success response containing the username
+{String} name: success response containing the username. 
 
 
 * **Error Response**
@@ -118,7 +118,7 @@ Used for logging in existing users to get their information. This API is called 
 
    Content: `{name:"ERROR"}`
 
-{String} name: response when an error is encountered
+{String} name: The word ERROR is sent back signifying that there was some mistake in either email or password and should be rechecked.
 
 * **Sample Call**
 
