@@ -1,6 +1,6 @@
 # **Top 3 Movies**
 
-Used for getting the 3 top rated movies. This API is called from the Home page and the Profile page on page initialization. It is used to get the 3 top rated movies from the database.
+Used for getting the 3 top rated movies. This API is called from the Home page and the Profile page on page initialization. It is used to get the 3 top rated movies from the database.The JSON response gets 3 movies of the type String. An error of the type String if error is encountered.
 
 * **URL**
 
@@ -58,7 +58,9 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
 # **Movie Review**
 
-Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization.
+Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization. Parameter 'movie' of type String is sent using the method POST and the response JSON has the following fields with their associated types
+  'budget': number
+  
 
 * **URL**
 
