@@ -58,7 +58,7 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
 # **Movie Review**
 
-Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization. Parameter 'movie' of type String is sent using the method POST and the response JSON has the following fields with their associated types: budget, run, rating, user of type number, site, des, rel, tag, title of type String, genres and production of type String. 
+Used for getting the review and other related information for a particular movie. This API is called from the Movie-Review page on page initialization. Parameter 'movie' of type String is sent using the method POST and the response JSON has the following fields with their associated types: budget, run, rating, user of type number, site, des, rel, tag, title of type String, genres and production are array of String. 
   
 
 * **URL**
@@ -140,7 +140,7 @@ Used for getting the review and other related information for a particular movie
 
 # **Check Movie Watched**
 
-Used for checking if the currently logged in user has watched a particular movie. This API is called from the Movie-Review page on page initialization.
+Used for checking if the currently logged in user has watched a particular movie. This API is called from the Movie-Review page on page initialization. The request JSON has String parameters which are movie and username. The response JSON is of type boolean with field 'watch'.
 
 * **URL**
 
@@ -205,7 +205,7 @@ Used for checking if the currently logged in user has watched a particular movie
 
 # **Movie Watched**
 
-Used for updating the database that the currently logged in user has watched a particular movie. This API is called from the Movie-Review page when the watched button is clicked.
+Used for updating the database that the currently logged in user has watched a particular movie. This API is called from the Movie-Review page when the watched button is clicked. The request JSON has String parameters which are movie and username. 
 
 * **URL**
 
@@ -251,7 +251,7 @@ Used for updating the database that the currently logged in user has watched a p
 
 # **Update Movie Rating**
 
-Used for updating the move rating in the database using the rating given by the currently logged in user for a particular movie. This API is called from the Movie-Review page when the rating is clicked.
+Used for updating the move rating in the database using the rating given by the currently logged in user for a particular movie. This API is called from the Movie-Review page when the rating is clicked. The request JSON has String parameters which are movie and username and rating of type number. The JSON response has rating and users of type number. 
 
 * **URL**
 
@@ -311,7 +311,7 @@ Used for updating the move rating in the database using the rating given by the 
 
 # **Watched Movies**
 
-Used for getting the movies watched by the currently logged in user. This API is called from the Movieswatched page on page initialization.
+Used for getting the movies watched by the currently logged in user. This API is called from the Movieswatched page on page initialization. The request JSON has username of type String and the response JSON has array of Strings.
 
 * **URL**
 
@@ -369,7 +369,7 @@ Used for getting the movies watched by the currently logged in user. This API is
 
 # **Top 10 Movies**
 
-Used for getting the top 10 rated movies. This API is called from the Trm (Top Rated Movies) page on page initialization.
+Used for getting the top 10 rated movies. This API is called from the Trm (Top Rated Movies) page on page initialization. The JSON response has an array of type Strings for the field 'movie'.
 
 * **URL**
 
