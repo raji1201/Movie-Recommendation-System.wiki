@@ -292,8 +292,7 @@ Used for updating the database that the currently logged in user has watched a p
 
 # **Update Movie Rating**
 
-Used for updating the movie rating in the database using the rating given by the currently logged in user for a particular movie. This API is called from the Movie-Review page when the rating is clicked. The request JSON has String parameters which are movie and username and rating of type number. The JSON response has rating and users of type number. 
-
+Used for updating the movie rating in the database using the rating given by the currently logged in user for a particular movie. This API is called from the Movie-Review page when the rating is clicked.
 * **URL**
 
    /updateRating
@@ -365,7 +364,7 @@ Used for updating the movie rating in the database using the rating given by the
 
 # **Watched Movies**
 
-Used for getting the movies watched by the currently logged in user. This API is called from the Movieswatched page on page initialization. The request JSON has username of type String and the response JSON has array of Strings.
+Used for getting the movies watched by the currently logged in user. This API is called from the Movieswatched page on page initialization. 
 
 * **URL**
 
@@ -402,11 +401,15 @@ Used for getting the movies watched by the currently logged in user. This API is
 
        }
 
+{Array of String}movies: Movies watched by the user.
+
 * **Error Response**
 
    Code: ERROR
 
    Content: {"ERROR"}
+
+{String} ERROR: Response when an error is encountered.
 
 * **Sample Call**
 
@@ -426,7 +429,7 @@ Used for getting the movies watched by the currently logged in user. This API is
 
 # **Top 10 Movies**
 
-Used for getting the top 10 rated movies. This API is called from the Trm (Top Rated Movies) page on page initialization. The JSON response has an array of type Strings for the field 'movie'.
+Used for getting the top 10 rated movies. This API is called from the Trm (Top Rated Movies) page on page initialization.
 
 * **URL**
 
@@ -456,11 +459,15 @@ Used for getting the top 10 rated movies. This API is called from the Trm (Top R
 
        }
 
+{Array of String}movies: Top rated movies.
+
 * **Error Response**
 
    Code: ERROR
 
    Content: {"ERROR"}
+
+{String} ERROR: Response when an error is encountered.
 
 * **Sample Call**
 
