@@ -1,6 +1,6 @@
 # **Top 3 Movies**
 
-Used for getting the 3 top rated movies. This API is called from the Home page and the Profile page on page initialization. It is used to get the 3 top rated movies from the database.The JSON response gets 3 movies of the type String. An error of the type String if error is encountered.
+Used for getting the 3 top rated movies. This API is called from the Home page and the Profile page on page initialization. It is used to get the 3 top rated movies from the database.
 
 * **URL**
 
@@ -37,6 +37,7 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 {String} m1: Top rated movie 1 
 
 {String}m2: Top rated movie 2
+
 {String}m3: Top rated movie 3
 
 * **Error Response**
@@ -44,6 +45,8 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
    Code: ERROR
 
    Content: `{"ERROR"}`
+
+{String} ERROR
 
 * **Sample Call**
 
@@ -86,6 +89,8 @@ Used for getting the review and other related information for a particular movie
    
        }
 
+{String}movie: Movie name for which review is needed.
+
 * **Success Response**
 
    Code: 200 
@@ -117,6 +122,28 @@ Used for getting the review and other related information for a particular movie
        user:5897
 
        }
+
+{Integer} budget: budget of movie.
+
+{String} site: movie website
+
+{Array of String} genres: genres the move is tagged for.
+
+{String} des: Description of movie.
+
+{String} rel: Release date of the movie
+
+{Integer} run: Number of days the movie ran.
+
+{String} tag: The tag of the movie
+
+{Array of String} production: List of production companies which produced the movie.
+
+{String} title: Title of the  movie
+
+{Integer} rating: Rating of movie on a scale of 10.
+
+{Integer} user: Number of users who rated the movie
 
 * **Error Response**
 
