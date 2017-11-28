@@ -1,3 +1,7 @@
+**Introduction**
+This guide shows the different functionality the website has and different ways the user can interact with it.
+
+
 **Sign Up**
 
 In this gif, a new user signs up by providing few details and is redirected to their profile page which shows top rated movies.
