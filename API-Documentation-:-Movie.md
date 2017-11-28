@@ -34,7 +34,10 @@ Used for getting the 3 top rated movies. This API is called from the Home page a
 
        }
 
-1
+{String} m1: Top rated movie 1 
+
+{String}m2: Top rated movie 2
+{String}m3: Top rated movie 3
 
 * **Error Response**
 
